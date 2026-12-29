@@ -1,11 +1,11 @@
 # Telegram UI Clone (React Native, Android style)
 
 ## Setup
-1. npx create-expo-app@latest tg --template blank
-2. cd tg
-3. npx expo install @react-navigation/native @react-navigation/native-stack react-native-screens react-native-safe-area-context @expo/vector-icons
-4. Copy App.js and src/ into the project
-5. npx expo start
+1. Download or clone this repository
+2. Open the folder in a terminal
+3. npm install
+4. npx expo start
+5. Scan the QR code with Expo Go
 
 Demo verification code: **12345**
 
